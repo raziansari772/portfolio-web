@@ -1,0 +1,220 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+
+}
+
+body{
+
+    
+        background-color: rgb(22, 22, 22);
+
+    color: white;
+
+}
+
+header{
+
+    display: flex;
+    justify-content: space-between;
+     background-color: rgba(37, 37, 37, 0.966);
+     padding: 20px 60px;
+     align-items: center;
+
+}
+.logo{
+    
+    height: 60px;
+    width: 80px;
+    object-fit: contain;
+    
+ }
+
+ nav a{
+    text-decoration: none;
+    color: white;
+    margin: 17px;
+ }
+
+ .hero {
+
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+ }
+
+ .hero span {
+      
+    color: brown;
+    font-weight: 750;
+
+ }
+
+.hero p , p{
+
+    margin: 20px;
+    font-size: 17px;
+     
+ }
+
+ .inter {
+
+    display: flex;
+    justify-content: center;
+    padding: 10px 90px;
+    border: 2px solid brown;
+    padding: 20px;
+    width: 90%;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+ }
+
+ .text p{
+    font-size: 18px;
+    width: 500px;
+
+ }
+
+ span {
+    color: brown;
+    font-weight: 800;
+    text-decoration: underline;
+ }
+
+ .image{
+
+    height: 300px;
+    object-fit: cover;
+    
+ }
+
+ 
+ button {
+
+     padding: 15px 30px;
+     background-color: brown;
+     border: none;
+     border-radius: 7px;
+     color: white;
+     cursor: pointer;
+     font-size: 17px;
+
+ }
+
+ section {
+
+    padding: 80px;
+    text-align: center;
+ }
+
+ .cards {
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+
+ }
+
+ .card{
+
+    padding: 40px;
+    background-color: rgba(37, 37, 37, 0.966);
+    width: 220px;
+    border-radius: 12px;
+    transition: 1s;
+
+ }
+
+ .card:hover{
+
+    transform: translateY(-15px);
+    background-color: brown;
+    color: black;
+    font-weight: 700;
+ }
+
+ input , textarea {
+
+    width: 60%;
+    padding: 15px;
+    display: block;
+    margin: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-weight: 700;
+
+ }
+
+ footer{
+
+    background-color: rgb(8, 8, 8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+
+ }
+
+ h2{
+
+    color: brown;
+    text-decoration: underline;
+
+}
+
+#abouts{
+
+    margin-bottom: 15px;
+
+}
+
+.light {
+
+    background-color: white;
+    color: black;
+
+}
+
+.light header {
+
+
+    background-color: rgb(121, 120, 119);
+
+}
+
+.light .card {
+
+    background-color: grey;
+
+}
+
+.light input , textarea {
+
+    border: 2px solid black;
+}
+
+.light footer {
+
+    color:brown
+}
+
+
+
+
+
+
+
+
